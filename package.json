@@ -1,0 +1,29 @@
+{
+  "name": "ngo-donation-management-api",
+  "version": "1.0.0",
+  "description": "RESTful API for NGO Donation Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "ngo",
+    "donation",
+    "management",
+    "api",
+    "express",
+    "nodejs"
+  ],
+  "author": "Kamal Kumar Mandal",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
